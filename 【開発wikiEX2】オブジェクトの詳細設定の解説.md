@@ -1,10 +1,10 @@
 # オブジェクトの詳細設定の解説
 これらの詳細設定は自由に読み取り及び書き込みをすることができます。
 なので、自作キャラクターで自由に使ってください。
-### num
+### int num
 オブジェクトの識別番号です。  
 他の登録オブジェクトとかぶるものを設定すると予期せぬ動きになる可能性があります。
-### type
+### ObjType type
 オブジェクトの基本的な性質を設定します。
 | 名称 | 詳細 |
 | ---- | ---- |
@@ -14,7 +14,7 @@
 | Enemy | 敵を表しています。プレイヤーに当たると毎フレーム、プレイヤーのHPを1減らし続けます。 |
 | EnemyBall | 敵の弾を表しています。プレイヤーに当たると、プレイヤーのHPをdamegeの分を減らしオブジェクトを削除します。 |
 | Shake | シャケを表しています。基本的に使いません。 |
-### move
+### MoveType move
 オブジェクトの基本的な移動の設定をします。
 | 名称 | 詳細 |
 | ---- | ---- |
@@ -33,7 +33,7 @@
 | BoundX | 画面の右端や左端で反射し、RemoveBoundCountMaxの回数分、反射すると、moveをspeedにします。 |
 | GoAwayFromBall | 常にxを2ずつ減らします。そして、プレイヤーの弾を避けます。 |
 | これ以外はまだ実装されていない |  |
-### attack
+### AttackType attack
 基本的な攻撃を設定します。
 | 名称 | 詳細 |
 | ---- | ---- |
@@ -41,7 +41,7 @@
 | Boss1 | ボス1の処理系統です。 |
 | Boss1_Fishing_Rod | 竿のオブジェクトの処理系統です。 |
 | これ以外はまだ実装されていない |  |
-### init
+### InitType init
 オブジェクトの初期化の処理を設定します。
 | 名称 | 詳細 |
 | ---- | ---- |
@@ -50,43 +50,47 @@
 | X0_YAuto | X座標を0にして、Y座標を自動設定します。 |
 | Y0_XAuto | y座標を0にして、x座標を自動設定します。 |
 | Y480_XAuto | y座標を480にして、x座標を自動設定します。 |
-### hp
+### int hp
 オブジェクトのhpを設定します。
-### shotNum
+### int shotNum
 attackで出す弾のオブジェクトのnumを設定します。
-### score
+### int score
 プレイヤーが倒したときのスコアを設定します。
-### IsBoss
+### bool IsBoss
 HPバーを出すかどうか
-### damage
+### int damage
 tyepがEnemyBallでプレイヤーが触れたときのダメージを設定します。
-### Code
+### string Code
 基礎処理のプログラムコードです。
-### IsUseCode
+### string CodeInit
+初期化するときに実行されるプログラムコードです。
+### string CodeRemove
+削除されるときに実行されるプログラムコードです。
+### bool IsUseCode
 このCodeを処理するかどうか
-### RemoveBoundCountMax
+### int RemoveBoundCountMax
 moveのBoundXの設定
-### SuperBoundNum
+### int SuperBoundNum
 moveのBoundSuperの設定
-### residue
+### int residue
 プレイヤーの残機を設定します。
-### ShakeEnabled
+### bool ShakeEnabled
 シャケパワーが有効かどうか
-### x
+### float x
 x座標
-### y
+### float y
 y座標
-### width
+### float width
 横幅です。変更しても反映されません。
-### height
+### float height
 縦幅です。変更しても反映されません。
-### speedX
+### float speedX
 主にx軸方向のスピードを設定します。
-### speedY
+### float speedY
 主にy軸方向のスピードを設定します。
-### angle
+### double angle
 ラジアン
-### text
+### string text
 表示するテキスト、複数行のAAにしたい場合は、登録オブジェクトリストの右クリックのテキストを設定で複数行を設定できます。
-### Color
+### Color Color
 表示するテキストの色を設定します。
