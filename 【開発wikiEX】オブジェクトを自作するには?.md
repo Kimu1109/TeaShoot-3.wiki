@@ -22,3 +22,6 @@ speedX *= -1;
 Ctrl+Shift+Sで登録オブジェクトを保存して、  
 Ctrl+Rで登録オブジェクトリストを再読み込みしましょう。  
 これで自作のキャラクターを作成することができました。
+
+### 細かい設定について
+https://github.com/Kimu1109/TeaShoot-3/wiki/%E3%80%90%E9%96%8B%E7%99%BAwikiEX2%E3%80%91%E3%82%AA%E3%83%96%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AE%E8%A9%B3%E7%B4%B0%E8%A8%AD%E5%AE%9A%E3%81%AE%E8%A7%A3%E8%AA%AC
