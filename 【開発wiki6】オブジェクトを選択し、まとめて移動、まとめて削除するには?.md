@@ -9,3 +9,5 @@
 1. WASDキーで移動。
 ## まとめて削除
 1. Cキーを押す。
+## 使用例
+![Animation2](https://github.com/Kimu1109/TeaShoot-3/assets/118643872/39389576-768b-467a-a179-9ffceacdd86b)
