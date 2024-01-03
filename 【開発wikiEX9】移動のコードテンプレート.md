@@ -43,3 +43,39 @@ lib.Add(player.y);
 ```
 <img src="https://github.com/Kimu1109/TeaShoot-3/assets/118643872/0dfbb40f-2e6f-4adf-86bf-a243894826cf" width="30%">
 
+
+## その4 フラグを使って移動する
+- move = Nothing
+- **IsUseCode = True**
+- **Code**
+```
+int moveFlag = (int)lib[0];
+int waitNum = (int)lib[1];
+
+switch(moveFlag) {
+
+//左へ移動
+case 0:
+    x -= 1;
+    if(x < 300) lib[0] = 1;
+    break;
+
+//少し待つ
+case 1:
+    lib[1] = waitNum + 1;
+    if(waitNum >= 100) lib[0] = 2;
+    break;
+
+//右へ移動
+case 2:
+    x += 1;
+    break;
+   
+}
+```
+- **CodeInit**
+```
+lib.Add(new int());
+lib.Add(new int());
+```
+<img src="https://github.com/Kimu1109/TeaShoot-3/assets/118643872/0105b774-d941-48f5-a860-c4b5adf0bd7a" width="30%">
