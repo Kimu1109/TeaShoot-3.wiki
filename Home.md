@@ -22,3 +22,5 @@ Issuesで報告してほしいです。
 8. [エラーって何?](https://github.com/Kimu1109/TeaShoot-3/wiki/%E3%80%90%E9%96%8B%E7%99%BAwiki11%E3%80%91%E3%82%A8%E3%83%A9%E3%83%BC%E3%81%A3%E3%81%A6%E4%BD%95%3F-%E5%B9%B4%E5%8F%8E%E3%81%AF%3F-%E6%9C%88%E5%8F%8E%E3%81%AF%3F-%E6%97%A5%E5%BD%93%E3%81%AF%3F-%E6%99%82%E7%B5%A6%E3%81%AF%3F)
 
 9. [オブジェクトを自作するには?](https://github.com/Kimu1109/TeaShoot-3/wiki/%E3%80%90%E9%96%8B%E7%99%BAwikiEX%E3%80%91%E3%82%AA%E3%83%96%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%82%92%E8%87%AA%E4%BD%9C%E3%81%99%E3%82%8B%E3%81%AB%E3%81%AF%3F)
+
+10. [ショートカット一覧](https://github.com/Kimu1109/TeaShoot-3/wiki/%E3%80%90%E9%96%8B%E7%99%BAwikiEX10%E3%80%91%E3%82%B7%E3%83%A7%E3%83%BC%E3%83%88%E3%82%AB%E3%83%83%E3%83%88%E4%B8%80%E8%A6%A7)
