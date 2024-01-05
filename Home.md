@@ -33,3 +33,9 @@ Issuesで報告してほしいです。
 [【開発wikiEX3】Objクラスに含まれる主な関数や変数](https://github.com/Kimu1109/TeaShoot-3/wiki/%E3%80%90%E9%96%8B%E7%99%BAwikiEX3%E3%80%91Obj%E3%82%AF%E3%83%A9%E3%82%B9%E3%81%AB%E5%90%AB%E3%81%BE%E3%82%8C%E3%82%8B%E4%B8%BB%E3%81%AA%E9%96%A2%E6%95%B0%E3%82%84%E5%A4%89%E6%95%B0)  
 > 2024/01/05  
 > 色々な関数の説明を追加しました。  
+
+## 解決した課題
+
+[【開発wikiEX12】System.Mathを使いたい!](https://github.com/Kimu1109/TeaShoot-3/wiki/%E3%80%90%E9%96%8B%E7%99%BAwikiEX12%E3%80%91System.Math%E3%82%92%E4%BD%BF%E3%81%84%E3%81%9F%E3%81%84!)
+> 2024/01/05 22:04
+> 自分用の備忘録です。by Kimu1109
