@@ -67,3 +67,89 @@ this.speedX = (float)Math.Cos(radian);
 this.speedY = (float)Math.Sin(radian);
 ```
 ![devex2-2](https://github.com/Kimu1109/TeaShoot-3/assets/118643872/2c36a1d6-e012-401a-adc2-aceb99c2fb1b)
+
+### `static Obj ResistIndexOf(int num)`
+指定されたnumの登録オブジェクトを検索し、そのObjを返します。
+```
+foreach (var item in resistList)
+{
+    if (item.num == num)
+    {
+        return item;
+    }
+}
+return resistList[0];
+```
+
+### `FitText(string text)`
+テキストを設定します。  
+そしてwidth(横幅)とheight(高さ)をテキストに合わせて設定します。
+```
+this.text = text;
+this.height = GetFontSize() * text.Replace("\r\n", "\n").Split(new[] { '\n', '\r' }).Count();
+this.width = GetDrawStringWidth(text, -1);
+```
+
+### `static Obj Clone(Obj copy)`
+copyのオブジェクトの中身をコピーした、Objを返します。  
+**これをしないと予期しない動きになる可能性が高いので、`ResistIndexOf`を使うときは、`Clone(ResistIndexOf(数字))`としてください!!**  
+```
+System.Xml.Serialization.XmlSerializer serializer = new System.Xml.Serialization.XmlSerializer(typeof(Obj));
+using (MemoryStream stream = new MemoryStream())
+{
+    serializer.Serialize(stream, copy);
+    stream.Position = 0;
+
+    return (Obj)serializer.Deserialize(stream);
+}
+```
+
+### `static string ReadAscii(string fileName)`
+アプリのあるフォルダ中にある`Ascii`フォルダの中にある`.txt`ファイルを読み込んで、そのテキストを返します。  
+`fileName`は`.txt`を除いたファイル名にしてください。  
+例:`ThisIsTest.txt` -> `ThisIsTest`
+```
+using (var sr = new StreamReader(@".\ascii\" + fileName + ".txt"))
+{
+    return sr.ReadToEnd();
+}
+```
+
+### `static uint ColorReverse(uint color)`
+指定した`color`の反対色を返します。  
+例:<font color="red">赤</font>-><font color="cyan">水色</font>
+```
+int r, g, b;
+GetColor2(color, out r, out g, out b);
+r = 255 - r;
+g = 255 - g;
+b = 255 - b;
+return GetColor(r, g, b);
+```
+
+### `static double Distance(double x1, double y1, double x2, double y2)`
+(x1,y1)と(x2,y2)の２つの座標の距離を計算して返します。
+```
+return Math.Sqrt(Math.Pow(x1 - x2, 2) + Math.Pow(y1 - y2, 2));
+```
+
+### `static double DistanceP(Point p1, Point p2)`
+p1の座標とp2の座標の2つの座標の距離を計算して返します。
+```
+return Math.Sqrt(Math.Pow(p1.x - p2.x, 2) + Math.Pow(p1.y - p2.y, 2));
+```
+
+### `int IsAllDrawingRange(bool IsFit = false)`
+オブジェクトが画面内に入っているかどうかを取得します。  
+以下が数字の意味です。  
+- 0 画面内に入っている
+- 1 Y座標が原因で入っていない
+- 2 X座標が原因で入っていない
+
+IsFit[True/False]は画面内に入っていないときは画面内に入れるかどうかです。
+
+### `static string AppPath()`
+アプリのファイルパスを返します。
+```
+return Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location);
+```
