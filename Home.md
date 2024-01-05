@@ -37,5 +37,5 @@ Issuesで報告してほしいです。
 ## 解決した課題
 
 [【開発wikiEX12】System.Mathを使いたい!](https://github.com/Kimu1109/TeaShoot-3/wiki/%E3%80%90%E9%96%8B%E7%99%BAwikiEX12%E3%80%91System.Math%E3%82%92%E4%BD%BF%E3%81%84%E3%81%9F%E3%81%84!)
-> 2024/01/05 22:04
-> 自分用の備忘録です。by Kimu1109
+> 2024/01/05 22:04  
+> 自分用の備忘録です。by Kimu1109  
